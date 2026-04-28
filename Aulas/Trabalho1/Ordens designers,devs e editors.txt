@@ -1,0 +1,29 @@
+//===============
+// PROGRAMADOR
+//===============
+
+1 - Fix bugs
+2 - Integrate API
+3 - Landing page
+4 - Boost performance
+5 - Site institucional
+
+//=============
+// EDITOR
+//=============
+
+1 - Edit social media
+2 - Edit vídeos
+3 - Fix color 
+4 - Remove Background
+5 - Thumbnail
+
+//==============
+// DESIGNER
+//==============
+
+1 - Business card
+2 - Social media design
+3 - Flyer
+4 - Create logo
+5 - Website layout
